@@ -29,7 +29,7 @@ func main() {
     table.SetHeader([]string{"#", "Step"})
 
     
-    // Append steps to the table with numbering
+    // Append steps to the table(numbering)
     for i, step := range steps {
         table.Append([]string{fmt.Sprint(i + 1), step})
     }
